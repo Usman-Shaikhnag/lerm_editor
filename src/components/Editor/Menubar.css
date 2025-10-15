@@ -1,0 +1,96 @@
+table {
+  border-collapse: collapse;
+  margin: 1em 0;
+  width: 100%;
+  background-color: white;
+}
+
+table td,
+table th {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  vertical-align: top;
+  background-color: white;
+  color: black;
+}
+
+table th {
+  font-weight: bold;
+  background-color: #f3f4f6;
+}
+
+table .selectedCell {
+  background-color: #e0e7ff;
+}
+
+.menu-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 1rem;
+  background-color: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px 4px 0 0;
+  margin-bottom: -1px;
+}
+
+.menu-group {
+  display: flex;
+  gap: 0.25rem;
+  padding-right: 0.5rem;
+  border-right: 1px solid #dee2e6;
+}
+.menu-group button {
+  color: #000;
+}
+
+.menu-group:last-child {
+  border-right: none;
+}
+
+.menu-bar button {
+  padding: 0.5rem 0.75rem;
+  background-color: #fff;
+  border: 1px solid #ced4da;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.menu-bar button:hover:not(:disabled) {
+  background-color: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.menu-bar button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.menu-bar button.is-active {
+  background-color: #007bff;
+  color: white;
+  border-color: #0056b3;
+}
+
+.menu-bar button strong,
+.menu-bar button em,
+.menu-bar button u,
+.menu-bar button s {
+  font-style: normal;
+  text-decoration: none;
+}
+
+.menu-bar button em {
+  font-style: italic;
+}
+
+.menu-bar button u {
+  text-decoration: underline;
+}
+
+.menu-bar button s {
+  text-decoration: line-through;
+}

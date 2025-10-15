@@ -1,0 +1,111 @@
+.document-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.document-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background-color: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.document-toolbar h1 {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.input-doc-id {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 120px;
+  font-size: 0.9rem;
+}
+
+.btn-save,
+.btn-export,
+.btn-load {
+  padding: 0.5rem 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.btn-save:hover,
+.btn-export:hover,
+.btn-load:hover {
+  background-color: #0056b3;
+}
+
+.btn-save:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.btn-export {
+  background-color: #28a745;
+}
+
+.btn-export:hover {
+  background-color: #218838;
+}
+
+.btn-load {
+  background-color: #6c757d;
+  display: inline-block;
+}
+
+.btn-load:hover {
+  background-color: #5a6268;
+}
+
+.save-status {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.document-content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 280px;
+  background-color: #fff;
+  border-right: 1px solid #e0e0e0;
+  overflow-y: auto;
+}
+
+.editor-panel {
+  flex: 1;
+  overflow-y: auto;
+  background-color: #fff;
+  padding: 2rem;
+}
+
+.no-page-selected {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #999;
+  font-size: 1.1rem;
+}
